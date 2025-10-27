@@ -1,0 +1,8 @@
+streamlit
+python-docx
+PyPDF2
+pandas
+odfpy
+scikit-learn
+langchain
+langchain-groq
